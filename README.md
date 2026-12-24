@@ -1,6 +1,10 @@
 # A company's story, told from its filings
 
-One page that turns a company's filings into a story a business owner can follow in about a minute. The company, Tarangini Packaging Private Limited, and every figure are made up.
+Companies in India file their yearly accounts, annual returns, secured loans and changes of directors with the government. Together, these filings tell a company's whole story, but they are hard to read unless that is your job.
+
+This project turns one company's filings into a single web page that a business owner can follow in about a minute. It covers nine years of Tarangini Packaging Private Limited, from its start in 2016 to its 2024-25 accounts. The company and all its figures are made up.
+
+The filings also have mistakes in them. One year has no accounts, a loan was repaid before it was registered, and one year's figures look 100 times too small. The page finds nine problems like these, shows what the file says next to what the page uses, and explains why. Nothing is changed quietly, and no missing figure is guessed.
 
 - **Live page:** https://filesure-project.vercel.app
 - **Video explanation (Loom):** <!-- paste the Loom link here -->
@@ -14,7 +18,7 @@ One page that turns a company's filings into a story a business owner can follow
 - Nine problems hidden in the filings, and what was done about each
 - Every filing, as it was sent
 
-It can open another company's file too. Empty, broken and very long files are handled, and the page has a button to try each one.
+The problems are found by code, not typed in by hand, so the page can open another company's file in the same layout. That file stays on your device. Empty, broken and very long files are handled too, and the page has a button to try each one.
 
 ## The nine problems
 
@@ -31,6 +35,14 @@ It can open another company's file too. Empty, broken and very long files are ha
 | Amounts come in rupees, lakhs and crores | Every amount is converted to full rupees |
 
 Two more things look odd but are fine, and the page says why.
+
+## How it is designed
+
+- **A box of papers.** Tarangini is a packaging company, so the page opens with its filings in a cardboard box.
+- **Plain words.** The page is written for business owners. Amounts are written out in full rupees, and every problem comes with a short reason.
+- **FileSure's colours.** On a laptop, about 60% of the page is white and lavender, 30% is navy and 10% is orchid.
+- **Motion.** Panels, charts and the box move as you scroll. If a visitor's device is set to reduce motion, the page stays still.
+- **Phone and laptop.** It was tested at 19 screen widths, from 320 to 2560 pixels.
 
 ## The files
 
