@@ -7,7 +7,7 @@ This project turns one company's filings into a single web page that a business 
 The filings also have mistakes in them. One year has no accounts, a loan was repaid before it was registered, and one year's figures look 100 times too small. The page finds nine problems like these, shows what the file says next to what the page uses, and explains why. Nothing is changed quietly, and no missing figure is guessed.
 
 - **Live page:** https://filesure-project.vercel.app
-- **Video explanation (Loom):** <!-- paste the Loom link here -->
+- **Video explanation (Loom):** https://www.loom.com/share/45d974df45594e559fac067cc1e606c0
 - **AI chats:** [ai-chats](ai-chats)
 
 ## What the page shows
